@@ -1,0 +1,61 @@
+##June 2016##
+
+ * **29/6** - Initial consultation meeting with the academic facilitator to find an idea for a project.
+
+##July 2016##
+
+##August 2016##
+
+##September 2016##
+
+ * **5/9** - A consultation with the academic facilitator about project idea I found.
+ * **20/9** – Toward the fulfillment of starter form I found that the industrial facilitator did not agree that I use the name of the company, and as a result I was looking for a new idea.
+
+##October 2016##
+
+ * **13/10** - After finding the idea of the database of the project site, a telephone acquaintance with Vladimir facilitator industrial and receiving e-mail from the requirements document and coordinate general expectations telephone call, sending the idea to Roger for approval.
+ * **18/10** - Starting form filling.
+
+##November 2016##
+
+ * **13/11** - Frontal introductory meeting with Vladimir and Alex, displaying the existing system by them and an explanation of the overall system to which the project belongs.
+ * **13/11** - I started to write the summary of form proposal following a meeting with industrial facilitator, I thought about the problems Nowadays and how they are solved with the project.
+ * **14/11** - Thinking and concentration problems in terms of software engineering project could, and thinking about solutions, I looked for similar work.
+ * **16/11** - I would have thought the functionality for project.
+ * **20/11** - Filling in standings requirements  as required by the company and thinking about the risks that can be and write them.
+ * **22/11** – Send form Step proposal to academic facilitator for approval.
+ * **27/11** - Repair of "proposal form" according to Roger's comments and consultations by e-mail about the Data Base Server.
+
+##December 2016##
+
+ * **5/12** - A telephone conversation with industrial facilitator to clarification of progress.
+ * **8/12** - Building tables on the local level have not yet logged the Data Base of Azure.
+ * **12/12** - A telephone conversation with industrial facilitator to clarification of progress.
+ * **10/12** - Azure account opening with industrial facilitator.
+ * **18/12** - Attempts to connect to the server without success (due to a permissions problem).
+ * **19/12** - Success connect to the Database server of Azure and A telephone conversation with industrial facilitator to clarification of progress.
+ * **26/12** - A telephone conversation with industrial facilitator to clarification of progress
+ * **27/12** - Rebuilding of the database on the server tables of Azure.
+ * **29/12** - Writing basic queries to connect to the system and retrieval of basic data.
+
+##January 2017##
+
+ * **2/1** - A telephone conversation with industrial facilitator to clarification of progress.
+ * **8/1** - Success in reading data from the server and subsequently creating a site login page.
+ * **9/1** - Meeting with the academic facilitator before prototype Step,checking the progress of the prototype phase, consultation about encryption code, database, clarification and consultation about the video and the project.
+ * **9/1** - A telephone conversation with industrial facilitator coordinate expectations again due to a lack of clarity was about certain subjects I encountered in writing the prototype phase.
+ * **10/1** - Adding new tables and changing character entering the system Following discussion with industrial facilitator.
+ * **15/1** - Send form the prototype phase to academic facilitator (without video) for approval and comments on the form.
+ * **16/1** - A telephone conversation with industrial facilitator to clarification of progress.
+ * **23/1** - Adding users  page to site that displays the employees of the Manager and details, a conversation with industrial  facilitator for clarification of progress,selecting code repository, upload code to repository.
+ * **26/1-3/2** - Learning to test and therefore there is no progress in the project.
+
+##February 2017##
+
+ * **5/2** - Add pages with no content to display the system in the video.
+ * **6/2** - a conversation with industrial  facilitator clarification of progress, preparation and filming video presentation prototype stage.
+ * **8/2** - Sending prototype form with video for review and approval of the academic facilitator and Sending video concurrently to industrial facilitator.
+ * **12/2** - Due to the requirement of Reuven - Project Manager - Transfer the calendar to github project (so far written in Trello).
+ * **12/2** - A small change in the video at the request of industrial facilitator.
+
+
