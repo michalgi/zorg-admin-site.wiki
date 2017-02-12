@@ -14,7 +14,8 @@
 ##October 2016##
 
  * **13/10** - After finding the idea of the database of the project site, a telephone acquaintance with Vladimir facilitator industrial and receiving e-mail from the requirements document and coordinate general expectations telephone call, sending the idea to Roger for approval.
- * **18/10** - Starting form filling.
+ * **18/10** - Starting form filling and submission the starter phase.
+
 
 ##November 2016##
 
@@ -27,7 +28,7 @@
  * **27/11** - Repair of "proposal form" according to Roger's comments and consultations by e-mail about the Data Base Server.
 
 ##December 2016##
-
+ * **4/12** -Stage proposal submission.
  * **5/12** - A telephone conversation with industrial facilitator to clarification of progress.
  * **8/12** - Building tables on the local level have not yet logged the Data Base of Azure.
  * **12/12** - A telephone conversation with industrial facilitator to clarification of progress.
