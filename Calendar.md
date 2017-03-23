@@ -58,5 +58,16 @@
  * **8/2** - Sending prototype form with video for review and approval of the academic facilitator and Sending video concurrently to industrial facilitator.
  * **12/2** - Due to the requirement of Reuven - Project Manager - Transfer the calendar to github project (so far written in Trello).
  * **12/2** - A small change in the video at the request of industrial facilitator.
+ * **19/2** - Try to add image to user but did not succeeded.
+ * **23/2** - Fixing faults that have emerged following an experiment to improve other things.
+
+##March 2017##
+
+ * **6/3** - a conversation with industrial  facilitator clarification of progress,Try to add image to user succeeded! .
+
+
+.
+
+
 
 
