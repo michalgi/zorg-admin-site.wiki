@@ -4,20 +4,20 @@
 
 ### July 2016
 
-##August 2016##
+### August 2016
 
-##September 2016##
+### September 2016
 
  * **5/9** - A consultation with the academic facilitator about project idea I found.
  * **20/9** – Toward the fulfillment of starter form I found that the industrial facilitator did not agree that I use the name of the company, and as a result I was looking for a new idea.
 
-##October 2016##
+### October 2016
 
  * **13/10** - After finding the idea of the database of the project site, a telephone acquaintance with Vladimir facilitator industrial and receiving e-mail from the requirements document and coordinate general expectations telephone call, sending the idea to Roger for approval.
  * **18/10** - Starting form filling and submission the starter phase.
 
 
-##November 2016##
+### November 2016
 
  * **13/11** - Frontal introductory meeting with Vladimir and Alex, displaying the existing system by them and an explanation of the overall system to which the project belongs.
  * **13/11** - I started to write the summary of form proposal following a meeting with industrial facilitator, I thought about the problems Nowadays and how they are solved with the project.
@@ -27,7 +27,7 @@
  * **22/11** – Send form Step proposal to academic facilitator for approval.
  * **27/11** - Repair of "proposal form" according to Roger's comments and consultations by e-mail about the Data Base Server.
 
-##December 2016##
+### December 2016
  * **4/12** -Stage proposal submission.
  * **5/12** - A telephone conversation with industrial facilitator to clarification of progress.
  * **8/12** - Building tables on the local level have not yet logged the Data Base of Azure.
@@ -39,7 +39,7 @@
  * **27/12** - Rebuilding of the database on the server tables of Azure.
  * **29/12** - Writing basic queries to connect to the system and retrieval of basic data.
 
-##January 2017##
+### January 2017
 
  * **2/1** - A telephone conversation with industrial facilitator to clarification of progress.
  * **8/1** - Success in reading data from the server and subsequently creating a site login page.
@@ -51,7 +51,7 @@
  * **23/1** - Adding users  page to site that displays the employees of the Manager and details, a conversation with industrial  facilitator for clarification of progress,selecting code repository, upload code to repository.
  * **26/1-3/2** - Learning to test and therefore there is no progress in the project.
 
-##February 2017##
+### February 2017
 
  * **5/2** - Add pages with no content to display the system in the video.
  * **6/2** - a conversation with industrial  facilitator clarification of progress, preparation and filming video presentation prototype stage.
@@ -61,7 +61,7 @@
  * **19/2** - Try to add image to user but did not succeeded.
  * **23/2** - Fixing faults that have emerged following an experiment to improve other things.
 
-##March 2017##
+### March 2017
 
  * **6/3** - a conversation with industrial  facilitator clarification of progress,Try to add image to user succeeded! .
  * **8/3-14/3** - Purim.
@@ -70,13 +70,19 @@
  * **23/3** - trying to show table of list table by binding to database directly succeeded!.
  * **27/3** - a conversation with industrial  facilitator clarification of progress.
 
-##April 2017##
+### April 2017
 
  * **3/4** - a conversation with industrial  facilitator clarification of progress.
  * **5/4** - trying to edit row of table from grid view fails.
  * **9/4-17/4** - Passover holiday.
  * **12/4** - more trying to update row in table from the page.
  * **19/4** - Meeting with the academic facilitator before build report Step,checking the progress and recommendations for possible additions to the site.
+ 
+ * **20/4** - a conversation with industrial  facilitator clarification of progress,and add adding of new table to table list and delete table from table list.
+ * **25/4** - add email page to the site, add captcha to enter page.
+ * **29/4** - trying to edit row of table from grid view succeeded!.
+ * **30/4** - add export table to excel, delete row from table,add column to table,delete column from table.
+
 
 
 
