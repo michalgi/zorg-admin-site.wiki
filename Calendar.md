@@ -64,7 +64,27 @@
 ##March 2017##
 
  * **6/3** - a conversation with industrial  facilitator clarification of progress,Try to add image to user succeeded! .
+ * **8/3-14/3** - Purim.
+ * **19/3** - trying to show table of list table by binding to database directly fail.
+ * **20-23/3** - learning about binding to database directly in the code.
+ * **23/3** - trying to show table of list table by binding to database directly succeeded!.
+ * **27/3** - a conversation with industrial  facilitator clarification of progress.
 
+##April 2017##
+
+ * **3/4** - a conversation with industrial  facilitator clarification of progress.
+ * **5/4** - trying to edit row of table from grid view fails.
+ * **9/4-17/4** - Passover holiday.
+ * **12/4** - more trying to update row in table from the page.
+ * **19/4** - Meeting with the academic facilitator before build report Step,checking the progress and recommendations for possible additions to the site.
+
+
+
+
+
+
+
+ 
 
 .
 
