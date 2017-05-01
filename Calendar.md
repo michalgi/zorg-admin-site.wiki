@@ -1,8 +1,8 @@
-##June 2016##
+ ##June 2016##
 
  * **29/6** - Initial consultation meeting with the academic facilitator to find an idea for a project.
 
- ##July 2016##
+##July 2016##
 
 ##August 2016##
 
