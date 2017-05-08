@@ -83,6 +83,9 @@
  * **29/4** - trying to edit row of table from grid view succeeded!.
  * **30/4** - add export table to excel, delete row from table,add column to table,delete column from table.
 
+### May 2017
+ * **9/5** - change userpage view & show all data bases but connect to one specific faild,try to add how many users loged in faild.
+
 
 
 
