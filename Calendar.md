@@ -84,9 +84,23 @@
  * **30/4** - add export table to excel, delete row from table,add column to table,delete column from table.
 
 ### May 2017
+ * **1/5** - added add column to table, delete column from table and adding link to email page.
  * **9/5** - change userpage view & show all data bases but connect to one specific faild,try to add how many users loged in faild.
-
-
+ * **16/5** - add column date in table list & Arrange the components in user page.
+ * **25/5** - design in enter_page and user_page.
+ * **28-29/5** - trying to upload the site to host of appharbor faild. 
+### June 2017
+ * **2/6** - trying to upload the site to host of appharbor sucsess!.
+ * **6/6** - meeting with the academic facilitator to get advice how to improve the project and trying to add option of chose database.
+ * **8/6** - fix mails page ,add machine list table to page, fix source table page.
+ * **9/6** - solved bug in adding table and delete tables, start to work on process page and fix bug in insert row to table & design. 
+ * **13/6** - continue to design user page,enable more one database sucsess,fix bug in emails,add machine list page,add history of change in machine list,add process pages(run cards).
+ * **14/6** - add refer to type of user in login , what any type will see and do.
+ * **15/6** - edit permission of worker ,Writing a report of delivery and editing a video. Sending the report and the video to the academic advisor.
+ * **16/6** - a conversation with industrial  facilitator clarification of progress and give him url of site.
+ * **18/6** - remove unnecessary button in user page an fix upload image & a conversation with industrial  facilitator clarification of progress.
+ * **20/6** - design, fix more bugs in upload image, change to company mail adrress.
+ * **21/6** -Further editing of the report and re-recording of the video after formatting.
 
 
 
